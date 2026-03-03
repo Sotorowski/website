@@ -786,51 +786,293 @@ body.light-mode .link-item:hover {
 }
 
 /* Responsive Design */
-@media (max-width: 768px) {
-    .name {
+@media (max-width: 1024px) {
+    .container {
+        max-width: 100%;
+        padding: 15px;
+        padding-top: 100px;
+    }
+    
+    .header {
+        max-width: 100%;
+        padding: 12px 15px;
+    }
+    
+    .top-intro-greeting {
+        font-size: 3.5rem;
+    }
+    
+    .top-intro-title {
         font-size: 2.5rem;
     }
     
-    .title {
-        font-size: 1.5rem;
+    .social-title,
+    .skills-title {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+        position: relative;
+        left: 0;
+        transform: none;
     }
     
-    .skills-grid {
-        grid-template-columns: 1fr;
+    .nav-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .nav-btn {
+        font-size: 0.9rem;
+        padding: 10px 16px;
+        gap: 6px;
+    }
+    
+    .nav-btn i {
+        font-size: 0.9rem;
+    }
+    
+    .dark-mode-toggle {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        width: 45px;
+        height: 45px;
+        font-size: 1.2rem;
+    }
+    
+    .container {
+        padding: 15px;
+        padding-top: 120px;
+    }
+    
+    .top-intro-greeting {
+        font-size: 2.8rem;
+        line-height: 1.2;
+    }
+    
+    .top-intro-title {
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+    
+    .top-intro-text,
+    .top-intro-email {
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+    
+    .social-title,
+    .skills-title {
+        font-size: 2rem;
+        text-align: center;
+    }
+    
+    .social-buttons {
+        align-items: center;
     }
     
     .social-row {
         flex-direction: column;
         align-items: center;
+        width: 100%;
+        gap: 15px;
     }
     
-    .hero {
-        padding: 40px 20px;
+    .social-btn {
+        width: 100%;
+        max-width: 250px;
+        justify-content: center;
+        padding: 12px 20px;
+        font-size: 1rem;
     }
     
-    .skills-section {
-        padding: 30px 20px;
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        justify-content: center;
     }
     
-    .about-content {
-        padding: 30px 20px;
+    .skill-item {
+        font-size: 1.3rem;
+        text-align: center;
+        margin: 0;
+        padding: 15px 10px;
+        background: rgba(211, 184, 140, 0.1) !important;
+        border-radius: 8px;
+        border: 1px solid rgba(211, 184, 140, 0.2) !important;
+    }
+    
+    .skill-item::before {
+        display: none;
+    }
+    
+    .bottom-about-section {
+        text-align: center;
+    }
+    
+    .footer-social {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .footer-social-link {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .copyright {
+        font-size: 1.1rem;
+        text-align: center;
+    }
+    
+    .works-grid,
+    .links-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .work-item,
+    .link-item {
+        padding: 25px 20px;
     }
 }
 
 @media (max-width: 480px) {
-    .container {
+    .header {
         padding: 10px;
     }
     
-    .name {
-        font-size: 2rem;
+    .dark-mode-toggle {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        top: 10px;
+        right: 10px;
     }
     
-    .title {
+    .nav-buttons {
+        gap: 8px;
+    }
+    
+    .nav-btn {
+        font-size: 0.8rem;
+        padding: 8px 12px;
+        gap: 4px;
+    }
+    
+    .nav-btn i {
+        font-size: 0.8rem;
+    }
+    
+    .container {
+        padding: 10px;
+        padding-top: 100px;
+    }
+    
+    .top-intro-greeting {
+        font-size: 2.2rem;
+    }
+    
+    .top-intro-title {
+        font-size: 1.6rem;
+    }
+    
+    .top-intro-text,
+    .top-intro-email {
+        font-size: 1rem;
+    }
+    
+    .social-title,
+    .skills-title {
+        font-size: 1.8rem;
+    }
+    
+    .social-btn {
+        font-size: 0.9rem;
+        padding: 10px 16px;
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .skill-item {
+        font-size: 1.1rem;
+        padding: 12px 8px;
+    }
+    
+    .bottom-about-name {
         font-size: 1.3rem;
     }
     
-    .description {
+    .bottom-about-description {
         font-size: 1rem;
+    }
+    
+    .footer-social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .copyright {
+        font-size: 0.9rem;
+    }
+    
+    .work-item,
+    .link-item {
+        padding: 20px 15px;
+    }
+    
+    .work-item h3,
+    .link-item h3 {
+        font-size: 1.1rem;
+    }
+    
+    .work-item p,
+    .link-item p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .nav-btn {
+        font-size: 0.7rem;
+        padding: 6px 10px;
+    }
+    
+    .nav-btn span {
+        display: none;
+    }
+    
+    .nav-btn i {
+        font-size: 1rem;
+    }
+    
+    .top-intro-greeting {
+        font-size: 1.8rem;
+    }
+    
+    .top-intro-title {
+        font-size: 1.4rem;
+    }
+    
+    .social-title,
+    .skills-title {
+        font-size: 1.5rem;
+    }
+    
+    .skill-item {
+        font-size: 1rem;
+        padding: 10px 6px;
     }
 }
